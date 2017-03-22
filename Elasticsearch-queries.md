@@ -42,7 +42,7 @@ GET sagenkarta/legend/_search
 ## Mer komplicerad query
 Sägner av typ "tryckt" eller "arkiv" som är i category "E" och som har informant som föddes mellan 1880 och 1900.
 
-Samtidigt hämtar ES alla socknar som tillhör sägner i den sökresultat.
+Samtidigt hämtar ES alla socknar som tillhör sägner i den sökresultat (aggregering).
 <pre>
 GET sagenkarta/legend/_search
 {
@@ -94,7 +94,7 @@ GET sagenkarta/legend/_search
       ]
     }
   },
-  "aggs": {
+  <b>"aggs": {
     "socken": {
       "nested": {
         "path": "places"
@@ -115,6 +115,6 @@ GET sagenkarta/legend/_search
         }
       }
     }
-  }
+  }</b>
 }
 </pre>
