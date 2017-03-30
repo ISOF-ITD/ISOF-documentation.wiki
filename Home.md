@@ -1,4 +1,14 @@
 Dokumentation för digitala ISOF projekter.
 
+## Kartfunktioner
+[Kartsidor i SiteVision](https://github.com/ISOF-ITD/ISOF-documentation/wiki/Kartsidor-i-SiteVision)
+
+### Dialektkartan
+[Importering av metadata från Excel (FileMaker export) till databasen](https://github.com/ISOF-ITD/ISOF-documentation/wiki/Inspelningar:--fr%C3%A5n-Excel-till-databasen)
+
 ## GeoServer
 [GeoServer inställningar](https://github.com/ISOF-ITD/ISOF-documentation/wiki/GeoServer)
+
+## Elasticsearch
+[Django Elasticsearch API test](https://github.com/ISOF-ITD/Django-Sagenkarta-Elasticsearch-demo)
+[Sägendatabas Elasticsearch queries](https://github.com/ISOF-ITD/ISOF-documentation/wiki/S%C3%A4gendatabas-Elasticsearch-queries)
