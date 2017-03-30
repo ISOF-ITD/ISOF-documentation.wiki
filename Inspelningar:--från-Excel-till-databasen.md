@@ -1,4 +1,4 @@
-Rutin för att flytta Excel FileMaker export fil till databasen. Excel filen innehåller metadata om inspelningar för dialektkartan och referenser till ljudfiler.
+Rutiner för att flytta Excel FileMaker export fil till databasen. Excel filen innehåller metadata om inspelningar för dialektkartan och referenser till ljudfiler.
 
 Verktygen för den rutinen finns i [ISOF-data-tools](https://github.com/ISOF-ITD/ISOF-data-tools) repositorien.
 
