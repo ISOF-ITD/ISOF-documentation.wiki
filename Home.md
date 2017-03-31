@@ -1,11 +1,11 @@
 Dokumentation för digitala ISOF projekter.
 
-##Django
+## Django
 
-###Generate edit application
+### Generate edit application
 Test: django baker
 
-###API
+### API
 Länkar:
 https://github.com/akoumjian/django-conduit
 
