@@ -1,5 +1,14 @@
 Dokumentation för digitala ISOF projekter.
 
+##Django
+
+###Generate edit application
+Test: django baker
+
+###API
+Länkar:
+https://github.com/akoumjian/django-conduit
+
 ## Kartfunktioner
 [Kartsidor i SiteVision](https://github.com/ISOF-ITD/ISOF-documentation/wiki/Kartsidor-i-SiteVision)
 
