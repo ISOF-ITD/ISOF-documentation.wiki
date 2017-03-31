@@ -13,6 +13,9 @@ kopiera allt från djangoapps_pc till djangoapps
 Source tree commit: 
 Första version. Inklusive pyCharm projektinställningar.
 
+Test
+runserver 0.0.0.0:8000
+
 push till master om inte ägare github-projekt och inte rättigheter.
 git -c diff.mnemonicprefix=false -c core.quotepath=false -c credential.helper=manager-st push -v --tags origin master:master
 remote: Permission to ISOF-ITD/djangoapps.git denied to perlaaso.
