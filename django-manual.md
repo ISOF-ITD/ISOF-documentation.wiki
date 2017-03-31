@@ -1,3 +1,10 @@
+# django admin
+## Admin datetime error
+För att undvika kortsiktigt, sätt:
+settings.py
+USE_TZ = False
+
+DatabaseError: (1292, "1292: Incorrect datetime value: '2017-03-31 15:01:36.616000+00:00' for column 'expire_date' at row 1", None)
 # Test
 pyCharm
 Create project django djangoapps, så namn blir rätt pyCharm-inställningar
