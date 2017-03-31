@@ -11,4 +11,5 @@ Dokumentation för digitala ISOF projekter.
 
 ## Elasticsearch
 [Django Elasticsearch API test](https://github.com/ISOF-ITD/Django-Sagenkarta-Elasticsearch-demo)
-[Sägendatabas Elasticsearch queries](https://github.com/ISOF-ITD/ISOF-documentation/wiki/S%C3%A4gendatabas-Elasticsearch-queries)
+
+[Sägendatabas: Elasticsearch queries](https://github.com/ISOF-ITD/ISOF-documentation/wiki/S%C3%A4gendatabas-Elasticsearch-queries)
