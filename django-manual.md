@@ -10,10 +10,10 @@ pyCharm
 File-New project-Django APPSNAME, så namn blir rätt pyCharm-inställningar kring namnet
 
 pyCharm django-project Struktur:
-radgivning
+projectContainerAnyName
 ├───.idea
 │   └───inspectionProfiles
-├───radgivning
+├───projectname
        settings.py
        urls.py
        wsgi.py
