@@ -5,6 +5,24 @@ settings.py
 USE_TZ = False
 
 DatabaseError: (1292, "1292: Incorrect datetime value: '2017-03-31 15:01:36.616000+00:00' for column 'expire_date' at row 1", None)
+# Skapa nytt django-projekt
+pyCharm
+File-New project-Django APPSNAME, så namn blir rätt pyCharm-inställningar kring namnet
+
+pyCharm django-project Struktur:
+radgivning
+├───.idea
+│   └───inspectionProfiles
+├───radgivning
+       settings.py
+       urls.py
+       wsgi.py
+       __init__.py
+└───templates
+    manage.py
+    radgivning
+    templates
+
 # Test
 pyCharm
 Create project django djangoapps, så namn blir rätt pyCharm-inställningar
