@@ -4,7 +4,7 @@ Exportera databasen till enskilda filar.
 
 Importera sägen filarna i Mallet. Lista övar svenska "stopwords" finns här: [https://github.com/stopwords-iso/stopwords-sv](https://github.com/stopwords-iso/stopwords-sv)
 
-`mallet import-dir --input [input-dir] --output sagenkarta-topic-input.mallet --keep-sequence --remove-stopwords --stoplist-file stopwords-complete`
+`mallet import-dir --input [input-dir] --output sagenkarta-topics.mallet --keep-sequence --remove-stopwords --stoplist-file stopwords-complete`
 
 Train topic model och exportera tabeller.
 
