@@ -8,6 +8,11 @@ http://www5.sprakochfolkminnen.se/flaskwebutforskning/proxyfl/sok=hen&svar=51967
 Går ej:
 http://www5.sprakochfolkminnen.se/flaskwebutforskning/proxyfl/sok=hen
 
+Clone med SourceTree:
+
+https://github.com/ISOF-ITD/Reactjs-Example
+
 Konfigurera sublimetext:
+
 http://localhost:8080/Reactjs-Example/
 http://learningcn.com/SublimeServer/
