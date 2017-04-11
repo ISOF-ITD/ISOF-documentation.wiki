@@ -1,6 +1,6 @@
 Aggregate person id och namn:
 
-```javascript
+```
 {
   "size": 0,
   "query": {
