@@ -6,7 +6,7 @@ I `createindex.js` i Sagenkarta-importer repositoriet skapar vi en ES index för
 {
   "analysis": {
     "filter": {
-      **"swedish_stop"**: {
+      "swedish_stop": {
         "type":       "stop",
         "stopwords":  "_swedish_" 
       },
