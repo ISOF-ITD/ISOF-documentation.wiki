@@ -1,6 +1,6 @@
 Elasticsearch använder "analyser" för att hantera text som bör indexeras. Vi kan använda analyser som "förstår" svenska för att göra det möjligt att sökning för t.ex. ordet "kvinna" hittar också "kvinnor".
 
-I `createindex.js` i Sagenkarta-importer repositoriet konfigurerar vi vår ES index med följande settings
+I `createindex.js` i Sagenkarta-importer repositoriet skapar vi en ES index för sägendatabasen och konfigurerar vår nya index med följande settings:
 
 ```
 {
