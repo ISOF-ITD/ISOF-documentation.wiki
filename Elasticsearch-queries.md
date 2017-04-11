@@ -1,6 +1,6 @@
 Aggregate person id och namn:
 
-```json
+```
 {
   "size": 0,
   "query": {
