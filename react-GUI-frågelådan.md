@@ -13,6 +13,8 @@ Clone med SourceTree:
 https://github.com/ISOF-ITD/Reactjs-Example
 
 Konfigurera sublimetext:
+http://learningcn.com/SublimeServer/
+
+Kör SublimeServer:
 
 http://localhost:8080/Reactjs-Example/
-http://learningcn.com/SublimeServer/
