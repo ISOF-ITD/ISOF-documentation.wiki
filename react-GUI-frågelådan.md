@@ -1,4 +1,5 @@
-API falsk för test:
+API flask för test:
+
 http://www5.sprakochfolkminnen.se/flaskwebutforskning/fragasr
 http://www5.sprakochfolkminnen.se/flaskwebutforskning/autocomplete.py?part=h
 
@@ -18,6 +19,7 @@ Svar i JSON:
 http://www4.sprakochfolkminnen.se/cgi-bin/srfl/autocomplete.py?part=h
 
 Svar i html:
+
 http://www4.sprakochfolkminnen.se/cgi-bin/srfl/fragasr.py?sok=hen&soktyp=sok2&fsub=S%C3%B6k&sid=1
 
 http://www4.sprakochfolkminnen.se/cgi-bin/srfl/visasvar.py?sok=hen&svar=77439
