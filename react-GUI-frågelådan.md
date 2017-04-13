@@ -17,8 +17,12 @@ http://learningcn.com/SublimeServer/
 
 Import https://github.com/ISOF-ITD/Reactjs-Example to https://github.com/ISOF-ITD/XXXX
 
-
-
 Kör SublimeServer:
 
 http://localhost:8080/Reactjs-Example/
+
+Följ:
+https://github.com/ISOF-ITD/Reactjs-Example/blob/master/README.md
+
+Autocomplete exempel:
+http://hackingbeauty.com/create-a-reactjs-component-part1/
