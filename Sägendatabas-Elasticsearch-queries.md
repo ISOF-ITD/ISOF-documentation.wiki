@@ -118,3 +118,64 @@ GET sagenkarta/legend/_search
   }</b>
 }
 </pre>
+
+## Geo query
+
+Hämtar dokumenter var places.location faller inom specifik område (57.91, 12.70; 57.74, 12.90).
+
+Samtidigt hämtar alla socknar som tillhör sägner i den sökresultat (aggregering).
+
+<pre>
+GET sagenkarta/legend/_search
+{
+  "query": {
+    "bool": {
+      "must": {
+        "nested": {
+          "path": "places",
+          "query": {
+            "bool": {
+              "filter": {
+                <b>"geo_bounding_box": {
+                  "places.location": {
+                    "top_left": {
+                      "lat": 57.910060,
+                      "lon": 12.701569
+                    },
+                    "bottom_right": {
+                      "lat": 57.741869,
+                      "lon": 12.902069
+                    }
+                  }
+                }</b>
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "aggs": {
+    "socken": {
+      "nested": {
+        "path": "places"
+      },
+      "aggs": {
+        "id": {
+          "terms": {
+            "field": "places.id",
+            "size": 100000
+          },
+          "aggs": {
+            "name": {
+              "terms": {
+                "field": "places.name"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+</pre>
