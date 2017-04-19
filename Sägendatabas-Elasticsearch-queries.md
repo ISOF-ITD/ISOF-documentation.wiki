@@ -183,3 +183,52 @@ GET sagenkarta/legend/_search
   }
 }
 </pre>
+
+## Topic modeling data
+
+Aggregate topics.
+
+<pre>
+{
+  "query": {
+    "query_string": {
+      "query": "taxonomy.category: A"
+    }
+  },
+  "size": 0,
+  "aggs": {
+    "category": {
+      "terms": {
+        "field": "taxonomy.name"
+      }
+    },
+    "topics": {
+      "nested": {
+        "path": "topics"
+      },
+      "aggs": {
+        "topic_terms": {
+          "nested": {
+            "path": "topics.terms"
+          },
+          "aggs": {
+            "topic_term": {
+              "terms": {
+                "field": "topics.terms.term",
+                "size": 10
+              },
+              "aggs": {
+                "probability": {
+                  "terms": {
+                    "field": "topics.terms.probability"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+</pre>
