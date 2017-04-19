@@ -5,30 +5,34 @@ GET sagenkarta/legend/_search
 {
   "query": {
     "bool": {
-      "should": [
-        {
-          "match": {
-            <b>"type": "tryckt"</b>
-          }
-        },
-        {
-          "match": {
-            <b>"type": "arkiv"</b>
-          }
-        }
-      ],
       "must": [
         {
           "bool": {
             "should": [
               {
                 "match": {
-                  <b>"text": "spöke"</b>
+                  "type": "tryckt"
                 }
               },
               {
                 "match": {
-                  <b>"text": "häst"</b>
+                  "type": "arkiv"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "bool": {
+            "should": [
+              {
+                "match": {
+                  "text": "spöke"
+                }
+              },
+              {
+                "match": {
+                  "text": "häst"
                 }
               }
             ]
