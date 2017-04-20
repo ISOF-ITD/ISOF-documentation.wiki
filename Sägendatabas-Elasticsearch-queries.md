@@ -281,13 +281,13 @@ GET sagenkarta/legend/_search
                                     <b>"topics.terms.term": "varg"</b>
                                   }
                                 },
-                                "functions": [
+                                <b>"functions": [
                                   {
                                     "field_value_factor": {
                                       "field": "topics.terms.probability"
                                     }
                                   }
-                                ]
+                                ]<b>
                               }
                             }
                           ]
