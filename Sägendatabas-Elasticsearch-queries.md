@@ -218,10 +218,8 @@ Aggregate topics.
                 "size": 10
               },
               "aggs": {
-                "probability": {
-                  "terms": {
-                    "field": "topics.terms.probability"
-                  }
+                "parent_doc_count": {
+                  "reverse_nested": {}
                 }
               }
             }
