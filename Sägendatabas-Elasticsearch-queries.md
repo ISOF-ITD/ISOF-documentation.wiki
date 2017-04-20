@@ -245,7 +245,8 @@ GET sagenkarta/legend/_search
         "text"
       ],
       "like": "Vid tvättning av lik skulle linnetrasorna varmed liket torkades förvaras i ladugården innanför dörren under taket på någon takås för att användas vid tillkommande behov. Fick man utslag som finnar och bölder skulle man tvätta med trasorna och då bli botad.",
-      "min_term_freq": 1
+      "min_term_freq": 1,
+      <b>"max_doc_freq"</b>: 200
     }
   }  
 }
