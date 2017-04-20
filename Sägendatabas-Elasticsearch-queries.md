@@ -251,3 +251,57 @@ GET sagenkarta/legend/_search
   }  
 }
 </pre>
+
+## Anpassad scoring värde
+
+När vi söker på ord i topic modeling data då kan vi anpassa scoring värdet som sorterar resultatet till ett speciellt värde i databasen. Här använder vi "probability" värdet som kommer från topic modelling data. Vi letar efter ordet "varg" och får först dom documenter var "varg" har högsta "propability" siffran.
+
+<pre>
+GET sagenkarta/legend/_search
+{
+  "query": {
+    "bool": {
+      "should": [
+        {
+          "nested": {
+            "path": "topics",
+            "query": {
+              "bool": {
+                "should": [
+                  {
+                    "nested": {
+                      "path": "topics.terms",
+                      "query": {
+                        "bool": {
+                          "should": [
+                            {
+                              <b>"function_score"</b>: {
+                                "query": {
+                                  "match": {
+                                    <b>"topics.terms.term": "varg"</b>
+                                  }
+                                },
+                                "functions": [
+                                  {
+                                    "field_value_factor": {
+                                      "field": "topics.terms.probability"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
+</pre>
