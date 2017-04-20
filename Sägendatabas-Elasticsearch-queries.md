@@ -240,7 +240,7 @@ Hämtar dokumenter med text som liknar angiven text.
 GET sagenkarta/legend/_search
 {
   "query": {
-    "mlt": {
+    <b>"mlt"</b>: {
       "fields": [
         "text"
       ],
