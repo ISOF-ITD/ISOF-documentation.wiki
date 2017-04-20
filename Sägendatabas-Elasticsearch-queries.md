@@ -287,7 +287,7 @@ GET sagenkarta/legend/_search
                                       "field": "topics.terms.probability"
                                     }
                                   }
-                                ]<b>
+                                ]</b>
                               }
                             }
                           ]
