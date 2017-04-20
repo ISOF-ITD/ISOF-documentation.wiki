@@ -43,7 +43,7 @@ GET sagenkarta/legend/_search
   }
 }
 </pre>
-## Mer komplicerad query
+## Kombinerad query och aggregering
 Sägner av typ "tryckt" eller "arkiv" som är i category "E" och som har informant som föddes mellan 1880 och 1900.
 
 Samtidigt hämtar ES alla socknar som tillhör sägner i den sökresultat (aggregering).
