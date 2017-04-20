@@ -186,7 +186,7 @@ GET sagenkarta/legend/_search
 
 ## Topic modeling data
 
-Aggregate topics.
+Aggregate topics. `reverse_nested` gör att vi hämtar antal documenter/sägner som har detta term.
 
 <pre>
 {
