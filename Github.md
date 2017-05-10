@@ -2,7 +2,7 @@
 
 Hämtar vissa mapp från Github repository.
 
-## Initialisera repositoriet
+## Initialisera repository
 
 ```
 mkdir sagenkarta
