@@ -1,6 +1,6 @@
 # Sparse checkout
 
-Hämtar vissa mapp från Github repository.
+Hämtar viss mapp från Github repository.
 
 ## Initialisera repository
 
