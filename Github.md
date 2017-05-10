@@ -17,3 +17,12 @@ git checkout [branchname] # ex: master
 ## Uppdatering
 
 `git pull origin master`
+
+## Hämta "fresh" från Github
+
+Löser "branch" problem men skriver över alla lokala ändringar.
+
+```
+git checkout master
+git reset --hard origin/master
+```
