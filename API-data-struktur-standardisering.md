@@ -1,3 +1,9 @@
+# Objekt
+
+...
+
+# Listor
+
 ```JSON
 {
 	"data": [
