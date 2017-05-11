@@ -29,7 +29,7 @@ git reset --hard origin/master
 
 # Exempel uppdatering
 ```
-[perla331@uuc-isof001-t frageladanFull]$ git pull origin master
+$ git pull origin master
 remote: Counting objects: 14, done.
 remote: Compressing objects: 100% (5/5), done.
 remote: Total 14 (delta 7), reused 14 (delta 7), pack-reused 0
