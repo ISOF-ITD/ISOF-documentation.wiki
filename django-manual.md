@@ -23,7 +23,7 @@ projectContainerAnyName
     radgivning
     templates
 
-# Test
+# Test av PyCharm-inställningar versionshanterade i git
 pyCharm
 Create project django djangoapps, så namn blir rätt pyCharm-inställningar
 
