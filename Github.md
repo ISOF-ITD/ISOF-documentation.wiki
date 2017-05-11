@@ -28,6 +28,7 @@ git reset --hard origin/master
 ```
 
 # Exempel uppdatering
+```
 [perla331@uuc-isof001-t frageladanFull]$ git pull origin master
 remote: Counting objects: 14, done.
 remote: Compressing objects: 100% (5/5), done.
@@ -44,3 +45,4 @@ Fast-forward
  www/css/style-basic.css              |    2 +-
  www/js/app.js                        |   24 ++++++-----
  6 files changed, 92 insertions(+), 22 deletions(-)
+```
