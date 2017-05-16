@@ -1,14 +1,19 @@
 # AutocompleteInput
 
-Den modulen fungerar som vanligt `<input />` men med stöd för autocomplete. Följande exempel fungerar som autocomplete fält för sockennamn från sägenkarta API.
+Den modulen fungerar som vanlig `<input />` men med stöd för autocomplete. Följande exempel fungerar som autocomplete fält för sockennamn från sägenkarta API.
 
 ```html
 <AutocompleteInput 
 	minChars="4" 
 	valueField="name"
 	searchUrl="http://www4.sprakochfolkminnen.se/sagner/api/locations/search/$s/search_field/place" 
-	value={this.state.textInput2Value} 
-	onChange={this.textInput2ValueChangeHandler} />
+	value={this.state.textInputValue} 
+	onChange={this.textInputValueChangeHandler} />
+```
+
+## Import
+```javascript
+import AutocompleteInput from './../../ISOF-React-modules/components/views/AutocompleteInput';
 ```
 
 ## Parametrar
@@ -50,8 +55,15 @@ render() {
 		minChars="4" 
 		valueField="name"
 		searchUrl="http://www4.sprakochfolkminnen.se/sagner/api/locations/search/$s/search_field/place" 
-		value={this.state.textInput2Value} 
-		onChange={this.textInput2ValueChangeHandler}
+		value={this.state.textInputValue} 
+		onChange={this.textInputValueChangeHandler}
 		listLabelFormatFunc={this.autocompleteFormatListLabel} />;
 }
+```
+
+## Import LESS
+
+Less/css för den modulen:
+```less
+@import "../ISOF-React-modules/less/ui-components/autocomplete-input.less";
 ```
