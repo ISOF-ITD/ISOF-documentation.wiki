@@ -1,5 +1,8 @@
 Dokumentation för digitala ISOF projekter.
 
+## React.js
+[ISOF-React-modules documentation](https://github.com/ISOF-ITD/ISOF-documentation/wiki/ISOF-React-modules)
+
 ## Django
 
 ### Generate edit application
