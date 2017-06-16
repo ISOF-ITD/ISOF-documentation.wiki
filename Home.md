@@ -12,6 +12,9 @@ Test: django baker
 Länkar:
 https://github.com/akoumjian/django-conduit
 
+### Command-line verktyg
+[Django relaterad command-line verktyg](https://github.com/ISOF-ITD/ISOF-documentation/wiki/Django-relaterad-command-line-verktyg)
+
 ## Kartfunktioner
 [Kartsidor i SiteVision](https://github.com/ISOF-ITD/ISOF-documentation/wiki/Kartsidor-i-SiteVision)
 
