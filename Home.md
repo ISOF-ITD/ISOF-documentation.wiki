@@ -25,7 +25,7 @@ https://github.com/akoumjian/django-conduit
 [GeoServer inställningar](https://github.com/ISOF-ITD/ISOF-documentation/wiki/GeoServer)
 
 ## Elasticsearch
-[Django Elasticsearch API test](https://github.com/ISOF-ITD/Django-Sagenkarta-Elasticsearch-demo)
+[Django Elasticsearch API](https://github.com/ISOF-ITD/Sagendatabas-ES-API)
 
 [Sägendatabas: Elasticsearch queries](https://github.com/ISOF-ITD/ISOF-documentation/wiki/S%C3%A4gendatabas-Elasticsearch-queries)
 
