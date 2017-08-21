@@ -1,3 +1,23 @@
 Kartsidor använder sidmall som kallas för "Fullbredd kartsida". Den mallen innehåller bara ISOF logga och två menyer.
 
-Kartsidor behöver <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" /> som snippet.
+Kartsidor behöver `<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />` som snippet.
+
+På sidan läggs till en HTML modul. Content ska vara "Custom HTML code". För sägenkartan gäller den här kod:
+
+```html
+<!-- Initialisera Faceboook API för att "dela" knappen skulle fungera -->
+<div id="fb-root"></div>
+<script>(function(d, s, id) {
+   var js, fjs = d.getElementsByTagName(s)[0];
+   if (d.getElementById(id)) return;
+   js = d.createElement(s); js.id = id;
+   js.src = "//connect.facebook.net/en_US/sdk.js#xfbml=1&version=v2.6";
+   fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));</script>
+
+<!-- Div elementet var React.js applikationen ska visas. -->
+<div id="app"></div>
+
+<!-- Inkludera app.js skripten som innehåller koden till själva applikationen. -->
+<script src="http://www4.sprakochfolkminnen.se/sagner/js/app.js"></script>
+```
