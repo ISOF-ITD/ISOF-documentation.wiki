@@ -21,3 +21,6 @@ På sidan läggs till en HTML modul. Content ska vara "Custom HTML code". För s
 <!-- Inkludera app.js skripten som innehåller koden till själva applikationen. -->
 <script src="http://www4.sprakochfolkminnen.se/sagner/js/app.js"></script>
 ```
+
+Det går att lägga till flera kartsidor som kommer då att visas i en röd meny ner till höger på kartsidornar. Det går även att lägga till undersidor för kartor (t.ex. "Om sägenkartan") som kommer visas på en vit meny överst till höger. Strukturen i Sitevision ska se ut så:
+![](https://github.com/ISOF-ITD/ISOF-documentation/raw/master/Sitevision-kartsidor-sitemap.png)
