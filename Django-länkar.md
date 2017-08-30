@@ -1,0 +1,1 @@
+https://coderwall.com/p/gsvbfw/rename-many-to-many-label-in-admin-interface
