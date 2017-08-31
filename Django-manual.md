@@ -1,4 +1,4 @@
-## django admin
+## Django admin
 ### Admin datetime error
 För att undvika kortsiktigt, sätt:
 ```
