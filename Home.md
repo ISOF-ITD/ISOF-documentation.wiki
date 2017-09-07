@@ -3,7 +3,7 @@ Dokumentation för digitala ISOF projekter.
 ## React.js
 [ISOF-React-modules documentation](https://github.com/ISOF-ITD/ISOF-documentation/wiki/ISOF-React-modules)
 
-[ISOF React.js exempel](https://github.com/ISOF-ITD/ISOF-React-modules-demo)
+[ISOF React.js exempel](http://www4.sprakochfolkminnen.se/reactjs/)
 
 ## Django
 
