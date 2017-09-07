@@ -1,3 +1,5 @@
+[Exempel sida](http://www4.sprakochfolkminnen.se/utveckling/reactjs/)
+
 # AutocompleteInput
 
 Den modulen fungerar som vanlig `<input />` men med stöd för autocomplete. Följande exempel fungerar som autocomplete fält för sockennamn från sägenkarta API.
