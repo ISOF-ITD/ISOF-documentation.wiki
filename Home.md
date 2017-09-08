@@ -7,7 +7,7 @@ Dokumentation för digitala ISOF projekter.
 
 [ISOF React.js route application exempel](http://www4.sprakochfolkminnen.se/utveckling/reactjs-router-exempel/) | [Källkod](https://github.com/ISOF-ITD/ISOF-Reactjs-router-app-example)
 
-[Kartsidor i SiteVision](https://github.com/ISOF-ITD/ISOF-documentation/wiki/Kartsidor-i-SiteVision)
+[Anpassning av kartsidor i SiteVision](https://github.com/ISOF-ITD/ISOF-documentation/wiki/Kartsidor-i-SiteVision)
 
 ## Django
 
