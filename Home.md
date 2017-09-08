@@ -5,6 +5,8 @@ Dokumentation för digitala ISOF projekter.
 
 [ISOF React.js exempel](http://www4.sprakochfolkminnen.se/utveckling/reactjs/)
 
+[ISOF React.js route application exempel](http://www4.sprakochfolkminnen.se/utveckling/reactjs-router-exempel/)
+
 ## Django
 
 ### Generate edit application
