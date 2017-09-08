@@ -7,6 +7,8 @@ Dokumentation för digitala ISOF projekter.
 
 [ISOF React.js route application exempel](http://www4.sprakochfolkminnen.se/utveckling/reactjs-router-exempel/)
 
+[Kartsidor i SiteVision](https://github.com/ISOF-ITD/ISOF-documentation/wiki/Kartsidor-i-SiteVision)
+
 ## Django
 
 ### Generate edit application
