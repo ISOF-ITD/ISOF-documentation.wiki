@@ -1,6 +1,6 @@
 Kartsidor använder sidmall som kallas för "Fullbredd kartsida". Den mallen innehåller bara ISOF logga och två menyer.
 
-Kartsidor behöver `<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />` som snippet i "Properties" för sidan.
+Kartsidor behöver `<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />` som snippet i "Properties" för sidan. Det behövs även lägga till css-filen för kartsidan i "Properties / Local CSS assets".
 
 På sidan läggs till en HTML modul. Content ska vara "Custom HTML code". För sägenkartan gäller den här kod:
 
